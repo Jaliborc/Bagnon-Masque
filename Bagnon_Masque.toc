@@ -7,8 +7,9 @@
 ## Group: BagBrother
 
 ## Dependencies: Masque, BagBrother
-## OptionalDeps: Bagnon, Bagnonium
+## OptionalDeps: Bagnon, Bagnonium, Scrap2
 ## Interface: 120105, 50504, 40402, 30404, 20506, 16001, 11509
 ## Version: 12.1.2
 
+skins\skins.xml
 src\main.lua
