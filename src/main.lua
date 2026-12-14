@@ -7,7 +7,7 @@ local Masque = LibStub('Masque')
 local Addon = Bagnon or Bagnonium
 if not Addon then return end
 
-for i, frameID in ipairs {'inventory', 'bank', 'guildbank', 'voidstorage'} do
+for i, frameID in ipairs {'inventory', 'bank', 'guildbank'} do
 	Masque:Group(Addon.Name, frameID .. ' - items')
 	Masque:Group(Addon.Name, frameID .. ' - bags')
 end
